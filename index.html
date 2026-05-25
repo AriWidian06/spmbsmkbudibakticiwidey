@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="/src/global.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+  <header class="bg-blue-900 text-white sticky top-0 z-50 shadow-md">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center space-x-3">
+        <div class="w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center font-bold text-blue-900 text-sm">
+          <img src="/Pictures/logo bubaci.jpeg" alt="Logo SMK Budi Bakti Ciwidey" class="h-full w-full object-cover rounded-full" />
+        </div>
+        <span class="font-bold text-sm tracking-wide">SMK BUDI BAKTI CIWIDEY</span>
+      </div>
+      <nav class="hidden md:flex space-x-8 text-sm font-medium">
+        <a href="#home" class="hover:text-yellow-300 transition">Beranda</a>
+        <a href="#jurusan" class="hover:text-yellow-300 transition">Jurusan</a>
+        <a href="#testimoni" class="hover:text-yellow-300 transition">Testimoni</a>
+        <a href="#daftar" class="bg-white text-blue-900 px-4 py-1.5 rounded-full font-semibold hover:bg-yellow-300 transition">Daftar</a>
+      </nav>
+      <button id="mobile-menu-button" type="button" aria-controls="mobile-menu" aria-expanded="false" class="md:hidden inline-flex flex-col items-center justify-center rounded-lg border border-white/20 bg-blue-900/90 p-2 text-white hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-white">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="block h-1.5 w-1.5 rounded-full bg-white mb-1"></span>
+        <span class="block h-1.5 w-1.5 rounded-full bg-white mb-1"></span>
+        <span class="block h-1.5 w-1.5 rounded-full bg-white"></span>
+      </button>
+    </div>
+    <div id="mobile-menu" class="md:hidden hidden bg-blue-950/95 border-t border-white/10">
+      <div class="px-6 py-4 space-y-3">
+        <a href="#home" class="block rounded-xl px-4 py-3 text-sm font-medium text-white hover:bg-white/10">Beranda</a>
+        <a href="#jurusan" class="block rounded-xl px-4 py-3 text-sm font-medium text-white hover:bg-white/10">Jurusan</a>
+        <a href="#testimoni" class="block rounded-xl px-4 py-3 text-sm font-medium text-white hover:bg-white/10">Testimoni</a>
+        <a href="#daftar" class="block rounded-xl bg-white text-blue-900 px-4 py-3 text-sm font-semibold hover:bg-yellow-300 transition">Daftar</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="max-w-7xl mx-auto px-6 pt-16 pb-20 grid md:grid-cols-2 gap-12 items-center">
+    <div class="space-y-6">
+      <h1 class="text-4xl md:text-5xl font-extrabold text-blue-950 leading-tight">
+        Raih Masa Depan Digitalmu bersama <span class="text-blue-800">SMK Budi Bakti Ciwidey</span> Dimulai Dari Sini!
+      </h1>
+      <p class="text-gray-600 text-lg leading-relaxed">
+        Siap Kerja Setelah Lulus Bersama SMK Budi Bakti Ciwidey.
+      </p>
+      <div>
+        <a href="#daftar" class="inline-block bg-blue-700 text-white font-semibold px-8 py-3.5 rounded-lg shadow-lg hover:bg-blue-800 transition transform hover:-translate-y-0.5">
+          Daftar Sekarang
+        </a>
+      </div>
+      <div class="flex flex-wrap gap-6 pt-4 text-sm font-medium text-gray-700">
+        <div class="flex items-center space-x-2">
+          <span class="w-3 h-3 bg-blue-900 rounded-full"></span>
+          <span>Akreditasi A</span>
+        </div>
+        <div class="flex items-center space-x-2">
+          <span class="w-3 h-3 bg-blue-900 rounded-full"></span>
+          <span>95% Lulusan Kerja</span>
+        </div>
+      </div>
+    </div>
+    <div class="relative flex justify-center">
+      <div class="absolute inset-0 bg-blue-600 rounded-3xl transform rotate-3 scale-95 opacity-90 -z-10"></div>
+      <div class="bg-blue-900 rounded-3xl overflow-hidden shadow-2xl border-4 border-white w-full h-[380px] flex items-end justify-center">
+        <div class="text-white text-center p-6 bg-gradient-to-t from-black/80 to-transparent w-full">
+            <p>
+              <img src="/Pictures/siswa.jpeg" alt="Siswa SMK Budi Bakti Ciwidey" class="mx-auto rounded-xl max-h-[400px] object-cover" />
+            </p>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tentang" class="bg-white py-20 border-t border-gray-100">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-extrabold text-red-600 mb-3">Kita Paham Kekhawatiran Anda</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto mb-16 font-medium">
+        Banyak orang tua dan Siswa menghadapi tantangan dalam memilih sekolah yang tepat, kami punya solusinya.
+      </p>
+
+      <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <div class="bg-white rounded-2xl border-2 border-red-500 overflow-hidden shadow-sm flex flex-col text-left">
+          <div class="p-6 flex-1">
+            <h3 class="text-lg font-bold text-red-600 mb-2">Takut Tidak Siap Kerja?</h3>
+            <p class="text-sm text-gray-500">Takut anak tidak siap menghadapi jenjang karier selanjutnya?</p>
+          </div>
+          <div class="bg-red-600 p-4 text-white text-sm font-semibold">
+            Solusi Kami: ada program mentoring karier, kunjungan industri
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl border-2 border-red-500 overflow-hidden shadow-sm flex flex-col text-left">
+          <div class="p-6 flex-1">
+            <h3 class="text-lg font-bold text-red-600 mb-2">Fasilitas Usang & Tidak Update?</h3>
+            <p class="text-sm text-gray-500">Teknologi terus berkembang, tapi fasilitas sekolah sering tertinggal.</p>
+          </div>
+          <div class="bg-red-600 p-4 text-white text-sm font-semibold">
+            Solusi: Lab komputer modern, software terbaru, dan studio desain profesional
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl border-2 border-red-500 overflow-hidden shadow-sm flex flex-col text-left">
+          <div class="p-6 flex-1">
+            <h3 class="text-lg font-bold text-red-600 mb-2">Bingung Pilih Jurusan?</h3>
+            <p class="text-sm text-gray-500">Tidak tahu minat dan bakat cocok di bidang apa.</p>
+          </div>
+          <div class="bg-red-600 p-4 text-white text-sm font-semibold">
+            Solusi: Tes minat dan bakat gratis dan konseling karir personal
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl border-2 border-red-500 overflow-hidden shadow-sm flex flex-col text-left">
+          <div class="p-6 flex-1">
+            <h3 class="text-lg font-bold text-red-600 mb-2">Lingkungan Tidak Kondusif?</h3>
+            <p class="text-sm text-gray-500">Khawatir dengan pergaulan bebas dan keamanan di sekolah.</p>
+          </div>
+          <div class="bg-red-600 p-4 text-white text-sm font-semibold">
+            Solusi: Lingkungan disiplin positif, Anti Bullying, dan guru pendamping
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="jurusan" class="bg-gray-50 py-24">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-extrabold text-blue-900 mb-3">Pilih Jurusan Impianmu</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto mb-16 font-medium">
+        Tiga program keahlian unggulan dengan prospek karir cerah dan fasilitas terbaik
+      </p>
+
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100 flex flex-col transform hover:scale-[1.02] transition duration-300">
+          <div class="relative h-52 overflow-hidden">
+            <img src="/Pictures/br.jpg" alt="BRP" class="absolute inset-0 w-full h-full object-cover object-top" style="object-position: center top;" />
+            <div class="absolute inset-0 bg-blue-900/50"></div>
+            <div class="relative z-10 flex h-full items-center justify-center">
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between text-center">
+            <div>
+              <h3 class="text-xl font-bold text-blue-900 mb-3">BRP</h3>
+              <p class="text-sm text-gray-600 leading-relaxed">Fokus pada manajemen bisnis modern, retail management, dan kewirausahaan digital</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100 flex flex-col transform hover:scale-[1.02] transition duration-300">
+          <div class="relative h-52 overflow-hidden">
+            <img src="/Pictures/rpl.jpg" alt="PPLG" class="absolute inset-0 w-full h-full object-cover object-top" style="object-position: center top;" />
+            <div class="absolute inset-0 bg-yellow-900/40"></div>
+            <div class="relative z-10 flex h-full items-center justify-center">
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between text-center">
+            <div>
+              <h3 class="text-xl font-bold text-blue-900 mb-3">PPLG</h3>
+              <p class="text-sm text-gray-600 leading-relaxed">Fokus pada programming, web development, mobile apps, dan game development</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100 flex flex-col transform hover:scale-[1.02] transition duration-300">
+          <div class="relative h-52 overflow-hidden">
+            <img src="/Pictures/dkv.jpg" alt="DKV" class="absolute inset-0 w-full h-full object-cover object-top" style="object-position: center top;" />
+            <div class="absolute inset-0 bg-red-900/50"></div>
+            <div class="relative z-10 flex h-full items-center justify-center">
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between text-center">
+            <div>
+              <h3 class="text-xl font-bold text-blue-900 mb-3">DKV</h3>
+              <p class="text-sm text-gray-600 leading-relaxed">Fokus pada Graphic desain, multimedia, dan branding</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-yellow-400 py-16">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-2xl md:text-3xl font-extrabold text-blue-950 mb-12">
+        Keunggulan Sekolah SMK Budi Bakti Ciwidey
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+        <div class="flex flex-col items-center space-y-3">
+          <div class="w-20 h-20 bg-blue-950 rounded-full overflow-hidden shadow-md">
+            <img src="Pictures/kunjin.jpg" alt="Kunjungan Industri" class="w-full h-full object-cover" />
+          </div>
+          <p class="font-bold text-blue-950 text-sm">Kunjungan Industri</p>
+        </div>
+        <div class="flex flex-col items-center space-y-3">
+          <div class="w-20 h-20 bg-blue-950 rounded-full overflow-hidden shadow-md">
+            <img src="Pictures/pkl.jpg" alt="Praktek Kerja Lapangan" class="w-full h-full object-cover" />
+          </div>
+          <p class="font-bold text-blue-950 text-sm">Praktek Kerja Lapangan</p>
+        </div>
+        <div class="flex flex-col items-center space-y-3">
+          <div class="w-20 h-20 bg-blue-950 rounded-full overflow-hidden shadow-md">
+            <img src="Pictures/ujikom.jpg" alt="Ujian Keahlian Kompetensi" class="w-full h-full object-cover" />
+          </div>
+          <p class="font-bold text-blue-950 text-sm">Ujian Keahlian Kompetensi</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimoni" class="bg-white py-20">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-extrabold text-blue-900 mb-2">Testimoni</h2>
+      <p class="text-gray-500 text-sm mb-16">Testimoni dari siswa, alumni, dan orang tua</p>
+
+      <div class="grid md:grid-cols-3 gap-8 items-stretch max-w-6xl mx-auto">
+        <div class="bg-indigo-50/50 p-6 rounded-2xl border border-indigo-100 flex flex-col justify-between text-left shadow-sm">
+          <p class="text-gray-700 italic text-sm leading-relaxed mb-6">"Guru-Gurunya sangat supportif dan pembelajaran nya mudah di mengerti"</p>
+          <div>
+            <p class="font-bold text-blue-950 text-sm">Anggi Angraeni</p>
+            <div class="text-yellow-500 text-xs mt-1">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="bg-indigo-50/70 p-6 rounded-2xl border border-indigo-100 grid grid-cols-2 gap-6 text-center items-center shadow-inner">
+          <div>
+            <p class="text-3xl font-extrabold text-blue-900">95%</p>
+            <p class="text-xs text-gray-500 font-medium mt-1">Lulusan Kerja</p>
+          </div>
+          <div>
+            <p class="text-3xl font-extrabold text-blue-900">50+</p>
+            <p class="text-xs text-gray-500 font-medium mt-1">Mitra Industri</p>
+          </div>
+          <div>
+            <p class="text-3xl font-extrabold text-blue-900">1000</p>
+            <p class="text-xs text-gray-500 font-medium mt-1">Siswa Aktif</p>
+          </div>
+          <div>
+            <p class="text-3xl font-extrabold text-blue-900">54</p>
+            <p class="text-xs text-gray-500 font-medium mt-1">Tahun Pengalaman</p>
+          </div>
+        </div>
+
+        <div class="bg-indigo-50/50 p-6 rounded-2xl border border-indigo-100 flex flex-col justify-between text-left shadow-sm">
+          <p class="text-gray-700 italic text-sm leading-relaxed mb-6">"Fasilitas sekolah yang memadai dan bagus"</p>
+          <div>
+            <p class="font-bold text-blue-950 text-sm">Davin Soleh</p>
+            <div class="text-yellow-500 text-xs mt-1">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="daftar" class="max-w-5xl mx-auto px-6 mb-20">
+    <div class="bg-blue-700 rounded-3xl p-10 md:p-14 text-center text-white shadow-xl relative overflow-hidden">
+      <div class="absolute -right-10 -top-10 w-40 h-40 bg-blue-600 rounded-full opacity-50 blur-xl"></div>
+      
+      <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Siap Memulai Karir Impian?</h2>
+      <p class="text-blue-100 text-sm md:text-base mb-10 max-w-xl mx-auto">
+        Jangan Tunda Lagi! Kuota PPDB 2026/2027 Terbatas. <span class="text-yellow-300 font-bold block mt-1">Daftar Sekarang</span>
+      </p>
+
+      <div class="bg-white/10 backdrop-blur-sm p-6 rounded-2xl max-w-md mx-auto space-y-4 border border-white/20">
+        <a href="https://forms.gle/DHKb85iZKi2pAu9fA" target="_blank" rel="noreferrer" class="block w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3.5 px-6 rounded-xl transition shadow-md text-center">
+          Isi Formulir Pendaftaran Online
+        </a>
+        <a href="https://wa.me/6285285648525?text=Halo%20SMK%20Budi%20Bakti%20Ciwidey" target="_blank" rel="noreferrer" class="block w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3.5 px-6 rounded-xl transition shadow-md text-center flex items-center justify-center space-x-2">
+          <span>Daftar Via WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-slate-900 text-gray-400 text-xs py-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8">
+      <div class="col-span-2 space-y-3">
+        <div class="flex items-center space-x-2 text-white font-bold text-sm">
+          <div class="w-6 h-6 bg-yellow-400 rounded-full overflow-hidden flex items-center justify-center text-blue-900 text-xs">
+            <img src="/Pictures/logo%20bubaci.jpeg" alt="Logo SMK Budi Bakti Ciwidey" class="w-full h-full object-cover rounded-full" />
+          </div>
+          <span>SMK Budi Bakti Ciwidey</span>
+        </div>
+        <p class="leading-relaxed max-w-sm">
+          Siap Mencetak lulusan kompeten berkarakter dan siap bersaing di dunia kerja nasional.
+        </p>
+      </div>
+      <div>
+        <h4 class="text-yellow-400 font-bold uppercase tracking-wider mb-3 text-[11px]">Jurusan</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-white transition">PPLG</a></li>
+          <li><a href="#" class="hover:text-white transition">BRP</a></li>
+          <li><a href="#" class="hover:text-white transition">DKV</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-yellow-400 font-bold uppercase tracking-wider mb-3 text-[11px]">Kontak</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="https://www.instagram.com/info.smkbudibakticiwidey?igsh=MTduZ3hueG9mc2xsNg==" target="_blank" rel="noreferrer" class="hover:text-white transition">Instagram</a></li>
+          <li><a href="https://wa.me/6285285648525?text=Halo%20SMK%20Budi%20Bakti%20Ciwidey" target="_blank" rel="noreferrer" class="hover:text-white transition">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 mt-12 pt-6 border-t border-slate-800/60 text-center text-[11px] flex flex-col md:flex-row justify-between items-center gap-4">
+      <p>&copy; 2026 SMK Budi Bakti Ciwidey. All rights reserved.</p>
+      <p class="text-gray-500 text-[10px] font-mono tracking-widest uppercase">Powered by <span class="text-white font-sans font-semibold">Spark Industry</span></p>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll handling for standard landing page actions
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if(target) {
+                target.scrollIntoView({
+                    behavior: 'smooth'
+                });
+            }
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.add('hidden');
+                document.getElementById('mobile-menu-button').setAttribute('aria-expanded', 'false');
+            }
+        });
+    });
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (mobileMenuButton && mobileMenu) {
+      mobileMenuButton.addEventListener('click', () => {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        mobileMenuButton.setAttribute('aria-expanded', String(!isOpen));
+      });
+    }
+  </script>
+</body>
+</html>
